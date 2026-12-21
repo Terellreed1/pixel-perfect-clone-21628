@@ -72,18 +72,16 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Aaron Hampton — Director & Cinematographer" },
-      { name: "description", content: "HB.3KK / Aaron Hampton — director and cinematographer based in the DMV. Cinematic sports films and brand stories." },
-      { property: "og:title", content: "Aaron Hampton — Director & Cinematographer" },
-      { property: "og:description", content: "HB.3KK / Aaron Hampton — director and cinematographer based in the DMV. Cinematic sports films and brand stories." },
+      { title: "AVISIONSTUDIO — Aaron Hampton, Director & Cinematographer" },
+      { name: "description", content: "AVISIONSTUDIO is Aaron Hampton, a director and cinematographer based in the DMV, crafting cinematic sports films and brand stories." },
+      { property: "og:title", content: "AVISIONSTUDIO — Aaron Hampton, Director & Cinematographer" },
+      { property: "og:description", content: "AVISIONSTUDIO is Aaron Hampton, a director and cinematographer based in the DMV, crafting cinematic sports films and brand stories." },
       { property: "og:type", content: "website" },
-      { property: "og:image", content: "https://aaronhampton.tv/assets/og-image.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "twitter:image", content: "https://aaronhampton.tv/assets/og-image.jpg" },
     ],
     links: [
       { rel: "icon", type: "image/png", href: "/favicon.png" },
-      { rel: "apple-touch-icon", href: "/favicon.png" },
+      { rel: "apple-touch-icon", href: "/apple-touch-icon.png" },
       {
         rel: "stylesheet",
         href: appCss,

@@ -126,7 +126,6 @@
     if (skipAll) { fail(); return; }
 
     v.addEventListener('error', fail);
-    v.addEventListener('abort', fail);
     Array.prototype.forEach.call(v.querySelectorAll('source'), function(s){
       s.addEventListener('error', fail);
     });
