@@ -3,18 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width,initial-scale=1" />
-<title>About — AVISIONSTUDIO / Aaron Hampton</title>
-<meta name="description" content="About Aaron Hampton, the director and cinematographer behind AVISIONSTUDIO, based in the DMV." />
+<title>About Aaron Hampton | Maryland Videographer &amp; Director | AVISIONSTUDIO</title>
+<meta name="description" content="Aaron Hampton is the director and cinematographer behind AVISIONSTUDIO, a DMV videographer shooting sports films, client work, spec ads and brand partner videos." />
+<meta name="robots" content="index,follow" />
+<meta name="author" content="Aaron Hampton" />
 <meta name="theme-color" content="#0a0a0b" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="AVISIONSTUDIO" />
-<meta property="og:title" content="About — AVISIONSTUDIO / Aaron Hampton" />
-<meta property="og:description" content="About Aaron Hampton, the director and cinematographer behind AVISIONSTUDIO, based in the DMV." />
+<meta property="og:locale" content="en_US" />
+<meta property="og:title" content="About Aaron Hampton | Maryland Videographer &amp; Director | AVISIONSTUDIO" />
+<meta property="og:description" content="Aaron Hampton is the director and cinematographer behind AVISIONSTUDIO, a DMV videographer shooting sports films, client work, spec ads and brand partner videos." />
 <meta property="og:image" content="/assets/og-image.jpg" />
+<meta property="og:image:alt" content="AVISIONSTUDIO wordmark on a dark cinematic background" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="About — AVISIONSTUDIO / Aaron Hampton" />
-<meta name="twitter:description" content="About Aaron Hampton, the director and cinematographer behind AVISIONSTUDIO, based in the DMV." />
+<meta name="twitter:title" content="About Aaron Hampton | Maryland Videographer &amp; Director | AVISIONSTUDIO" />
+<meta name="twitter:description" content="Aaron Hampton is the director and cinematographer behind AVISIONSTUDIO, a DMV videographer shooting sports films, client work, spec ads and brand partner videos." />
 <meta name="twitter:image" content="/assets/og-image.jpg" />
+<meta name="twitter:image:alt" content="AVISIONSTUDIO wordmark on a dark cinematic background" />
 <link rel="sitemap" type="application/xml" href="sitemap.xml" />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -52,6 +57,15 @@
   }
   .about-body .prose p:last-child{margin-bottom:0}
   .about-body .prose p:not(.is-typing):not(.is-done){visibility:hidden}
+  .about-body h2:not(.is-typing):not(.is-done){visibility:hidden}
+
+  /* Questions */
+  .faq{max-width:1400px;margin:0 auto;padding:80px 36px 120px;border-top:1px solid var(--hairline)}
+  .faq h2{font-size:11px;letter-spacing:.32em;text-transform:uppercase;color:var(--ink-dim);font-weight:500;margin-bottom:40px}
+  .faq__list{display:grid;grid-template-columns:1fr 1fr;gap:48px 80px}
+  .faq__list h3{font-family:'Instrument Serif',Georgia,serif;font-size:clamp(22px,2.2vw,30px);font-weight:400;line-height:1.15;letter-spacing:.02em;margin-bottom:12px}
+  .faq__list p{font-size:15px;line-height:1.6;color:var(--ink-dim);max-width:46ch;text-wrap:pretty}
+  .faq__list a{color:var(--ink);border-bottom:1px solid var(--ink-faint);padding:12px 0 2px}
 
   /* Towson partner strip (replaces the facts row) */
   .partner{
@@ -73,7 +87,7 @@
 
   /* Gear (no heading, just the grid) */
   .kit{
-    max-width:1400px;margin:0 auto;padding:80px 36px 120px;
+    max-width:1400px;margin:0 auto;padding:80px 36px 80px;
     border-top:1px solid var(--hairline);
   }
   .kit__list{display:grid;grid-template-columns:repeat(4, 1fr);gap:48px}
@@ -100,9 +114,162 @@
     .partner__link{justify-self:start}
     .kit{padding:48px 20px 80px}
     .kit__list{grid-template-columns:1fr 1fr;gap:32px}
+    .kit{padding-bottom:48px}
+    .faq{padding:48px 20px 80px}
+    .faq__list{grid-template-columns:1fr;gap:32px}
     .about-socials{padding:40px 20px 60px;flex-direction:column;align-items:flex-start;gap:16px}
   }
 </style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "/#website",
+   "name": "AVISIONSTUDIO",
+   "url": "/",
+   "publisher": {
+    "@id": "/#avisionstudio"
+   },
+   "inLanguage": "en"
+  },
+  {
+   "@type": "ProfessionalService",
+   "@id": "/#avisionstudio",
+   "name": "AVISIONSTUDIO",
+   "description": "AVISIONSTUDIO is the video production studio of Aaron Hampton: sports films, hired client work, spec ads and brand partner videos.",
+   "url": "/",
+   "image": "/assets/og-image.jpg",
+   "email": "mailto:filmedby3kk@gmail.com",
+   "founder": {
+    "@id": "/#aaron-hampton"
+   },
+   "areaServed": [
+    {
+     "@type": "AdministrativeArea",
+     "name": "DMV (Washington metropolitan area)"
+    },
+    {
+     "@type": "State",
+     "name": "Maryland"
+    },
+    {
+     "@type": "City",
+     "name": "Washington, DC"
+    },
+    {
+     "@type": "State",
+     "name": "Virginia"
+    }
+   ],
+   "knowsAbout": [
+    "Sports videography",
+    "Cinematography",
+    "Directing",
+    "Commercial video production"
+   ],
+   "sameAs": [
+    "https://www.instagram.com/avisionstudio_/"
+   ]
+  },
+  {
+   "@type": "Person",
+   "@id": "/#aaron-hampton",
+   "name": "Aaron Hampton",
+   "jobTitle": "Videographer, Director and Cinematographer",
+   "description": "Aaron Hampton is the director and cinematographer behind AVISIONSTUDIO, based in the DMV (Maryland, Washington DC and Virginia).",
+   "url": "/about.html",
+   "image": "/assets/about-photo.webp",
+   "email": "mailto:filmedby3kk@gmail.com",
+   "worksFor": {
+    "@id": "/#avisionstudio"
+   },
+   "sameAs": [
+    "https://www.linkedin.com/in/aaron-hampton-4b6a33285/",
+    "https://www.instagram.com/avisionstudio_/"
+   ]
+  },
+  {
+   "@type": "AboutPage",
+   "@id": "/about.html#webpage",
+   "url": "/about.html",
+   "name": "About Aaron Hampton | Maryland Videographer & Director | AVISIONSTUDIO",
+   "description": "Aaron Hampton is the director and cinematographer behind AVISIONSTUDIO, a DMV videographer shooting sports films, client work, spec ads and brand partner videos.",
+   "isPartOf": {
+    "@id": "/#website"
+   },
+   "about": {
+    "@id": "/#avisionstudio"
+   },
+   "inLanguage": "en",
+   "primaryImageOfPage": "/assets/og-image.jpg",
+   "mainEntity": {
+    "@id": "/#aaron-hampton"
+   },
+   "breadcrumb": {
+    "@id": "/about.html#breadcrumb"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "@id": "/about.html#breadcrumb",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "About",
+     "item": "/about.html"
+    }
+   ]
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "/about.html#faq",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "What kind of videos do you make?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Sports films, hired client work, spec ads, brand partner videos and short creative films. All 32 films are on the Work page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Where are you based, and do you travel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Based in the DMV: Maryland, Washington DC and Virginia. Available worldwide."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I book a shoot?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Fill in the short form on the Contact page or email filmedby3kk@gmail.com. Replies usually land within a day."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Who have you worked with?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Towson University, Morgan State University, DC Power Football Club, Kappa Alpha Psi and Sigma Gamma Rho. The Work page also includes three Adidas partner videos."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
 </head>
 <body>
 <!-- PRELOADER -->
@@ -171,7 +338,7 @@
 <header class="page-head">
   <div class="page-head__bg" style="background-image:url('assets/header-about.webp')"></div>
   <h1 class="page-head__title">About</h1>
-  <p class="page-head__lead">Director and cinematographer. I shoot commercial, music, documentary, and narrative work, in whatever order the year asks for.</p>
+  <p class="page-head__lead">I&rsquo;m Aaron Hampton, the director and cinematographer behind AVISIONSTUDIO, based in the DMV (Maryland, DC and Virginia). I shoot sports films, client work, spec ads and brand partner videos.</p>
 </header>
 
 <div class="light-leak" aria-hidden="true"><span></span></div>
@@ -181,11 +348,11 @@
     <img width="1280" height="853" src="assets/about-photo.webp" alt="Aaron Hampton holding a camera" loading="eager" decoding="async" />
   </div>
   <div>
-    <h2 data-type="the long version....">&nbsp;</h2>
+    <h2 data-type="the long version....">the long version....</h2>
     <div class="prose" id="aboutProse">
-      <p data-type="I came to filmmaking through still photography, the long way around. Cameras have always been the easy part. Knowing what to point them at is the work.">&nbsp;</p>
-      <p data-type="My favorite shoots happen at the edge of the day, when the light gets honest. I work small and quiet. I keep crews lean. I edit my own pictures whenever a client lets me.">&nbsp;</p>
-      <p data-type="The point is to make something a person remembers a week later, not just something that performs on a feed.">&nbsp;</p>
+      <p data-type="I came to filmmaking through still photography, the long way around. Cameras have always been the easy part. Knowing what to point them at is the work.">I came to filmmaking through still photography, the long way around. Cameras have always been the easy part. Knowing what to point them at is the work.</p>
+      <p data-type="My favorite shoots happen at the edge of the day, when the light gets honest. I work small and quiet. I keep crews lean. I edit my own pictures whenever a client lets me.">My favorite shoots happen at the edge of the day, when the light gets honest. I work small and quiet. I keep crews lean. I edit my own pictures whenever a client lets me.</p>
+      <p data-type="The point is to make something a person remembers a week later, not just something that performs on a feed.">The point is to make something a person remembers a week later, not just something that performs on a feed.</p>
     </div>
   </div>
 </section>
@@ -271,13 +438,35 @@
   </div>
 </section>
 
+<section class="faq" aria-labelledby="faqTitle">
+  <h2 id="faqTitle">Questions</h2>
+  <div class="faq__list">
+    <div>
+      <h3>What kind of videos do you make?</h3>
+      <p>Sports films, hired client work, spec ads, brand partner videos and short creative films. All 32 films are on the <a href="work.html">Work page</a>.</p>
+    </div>
+    <div>
+      <h3>Where are you based, and do you travel?</h3>
+      <p>Based in the DMV: Maryland, Washington DC and Virginia. Available worldwide.</p>
+    </div>
+    <div>
+      <h3>How do I book a shoot?</h3>
+      <p>Fill in the short form on the <a href="contact.html">Contact page</a> or email filmedby3kk@gmail.com. Replies usually land within a day.</p>
+    </div>
+    <div>
+      <h3>Who have you worked with?</h3>
+      <p><a href="clients.html">Towson University</a>, Morgan State University, DC Power Football Club, Kappa Alpha Psi and Sigma Gamma Rho. The Work page also includes three Adidas partner videos.</p>
+    </div>
+  </div>
+</section>
+
 <footer class="site-foot">
   <div class="site-foot__big">
     <span>Let's make<br/>something.</span><br/>
     <a class="site-foot__mail" href="mailto:filmedby3kk@gmail.com">filmedby3kk@gmail.com</a>
   </div>
   <div>
-    <h4>Index</h4>
+    <p class="site-foot__h">Index</p>
     <ul>
       <li><a href="work.html">Work</a></li>
       <li><a href="about.html">About</a></li>
@@ -286,10 +475,10 @@
     </ul>
   </div>
   <div>
-    <h4>Elsewhere</h4>
+    <p class="site-foot__h">Elsewhere</p>
     <div class="socials">
-      <a href="https://www.instagram.com/avisionstudio_/" target="_blank" rel="noopener" aria-label="Instagram"><img width="160" height="160" src="assets/instagram.webp" alt="Instagram" loading="lazy" decoding="async" /></a>
-      <a href="https://www.linkedin.com/in/aaron-hampton-4b6a33285/" target="_blank" rel="noopener" aria-label="LinkedIn"><img width="64" height="64" src="assets/linkedin.svg" alt="LinkedIn" loading="lazy" decoding="async" /></a>
+      <a href="https://www.instagram.com/avisionstudio_/" target="_blank" rel="noopener" aria-label="AVISIONSTUDIO on Instagram"><img width="160" height="160" src="assets/instagram.webp" alt="Instagram logo" loading="lazy" decoding="async" /></a>
+      <a href="https://www.linkedin.com/in/aaron-hampton-4b6a33285/" target="_blank" rel="noopener" aria-label="Aaron Hampton on LinkedIn"><img width="64" height="64" src="assets/linkedin.svg" alt="LinkedIn logo" loading="lazy" decoding="async" /></a>
     </div>
   </div>
   <div class="site-foot__base">

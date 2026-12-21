@@ -1,0 +1,18 @@
+# AVISIONSTUDIO
+
+> AVISIONSTUDIO is the video work of Aaron Hampton, a videographer, director and cinematographer based in the DMV (Maryland, Washington DC and Virginia).
+
+Aaron Hampton makes sports films, hired client work, spec ads, brand partner videos and short creative films. The site shows 32 films, including three Adidas partner videos and the Power TV Ad. Clients listed on the site are Towson University, Morgan State University, DC Power Football Club, Kappa Alpha Psi and Sigma Gamma Rho. He is based in the DMV and available worldwide. Booking is through the contact page or by email at filmedby3kk@gmail.com.
+
+## Pages
+
+- [Home](/): Introduction to AVISIONSTUDIO with selected films.
+- [Work](/work.html): Gallery of 32 films, filterable by Sports, Hired Work, Creative / Short Films and Spec Ads.
+- [About](/about.html): Who Aaron Hampton is, the kinds of work he shoots, his gear and common client questions.
+- [Clients](/clients.html): Teams, schools and organizations he has filmed for.
+- [Contact](/contact.html): Project enquiry form and email address for booking.
+
+## Optional
+
+- [Instagram](https://www.instagram.com/avisionstudio_/): AVISIONSTUDIO on Instagram.
+- [LinkedIn](https://www.linkedin.com/in/aaron-hampton-4b6a33285/): Aaron Hampton on LinkedIn.

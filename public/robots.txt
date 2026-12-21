@@ -1,2 +1,7 @@
 User-agent: *
 Allow: /
+
+# No domain is connected yet, so the sitemap is given as a root-relative path.
+# Once the real domain is live, replace the line below with the full address,
+# for example: Sitemap: https://YOUR-DOMAIN/sitemap.xml
+Sitemap: /sitemap.xml
