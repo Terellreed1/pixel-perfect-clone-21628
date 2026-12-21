@@ -9,13 +9,13 @@
 <link rel="sitemap" type="application/xml" href="sitemap.xml" />
 <link rel="icon" type="image/png" href="favicon.png" />
 <link rel="apple-touch-icon" href="favicon.png" />
-<meta property="og:image" content="https://pixel-perfect-clone-21628.lovable.app/assets/og-image.jpg" />
-<meta name="twitter:image" content="https://pixel-perfect-clone-21628.lovable.app/assets/og-image.jpg" />
+<meta property="og:image" content="https://aaronhampton.tv/assets/og-image.jpg" />
+<meta name="twitter:image" content="https://aaronhampton.tv/assets/og-image.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="preconnect" href="https://www.dropbox.com" crossorigin />
   <link rel="preconnect" href="https://dl.dropboxusercontent.com" crossorigin />
-<link rel="preload" as="image" href="assets/hb3kk-logo.png" fetchpriority="high" />
+<link rel="preload" as="image" href="assets/hero-poster.jpg" fetchpriority="high" />
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="site.css" />
 <style>
@@ -108,7 +108,7 @@
   }
   .hero__name{
     font-family:'Instrument Serif',serif;font-weight:400;font-style:italic;
-    font-size:clamp(90px,20vw,320px);
+    font-size:clamp(44px,12.5vw,230px);white-space:nowrap;
     line-height:.88;letter-spacing:-.02em;text-transform:none;
     text-shadow:0 6px 40px rgba(0,0,0,.55);
     will-change:filter,transform;
@@ -276,7 +276,7 @@
   }
 
   @media (max-width:800px){
-    .hero__name{font-size:clamp(64px,20vw,140px)}
+    .hero__name{font-size:clamp(44px,12.5vw,140px)}
     .featured__head{padding:80px 20px 32px;flex-direction:column;align-items:flex-start;gap:14px}
     .cinema__overlay{padding:5vh 6vw}
     .cinema__title{font-size:clamp(48px,14vw,100px)}
@@ -478,7 +478,7 @@
 <section class="hero" data-screen-label="01 Hero" id="hero">
   <div class="hero__media" id="heroMedia">
     <div class="hero__placeholder" aria-hidden="true"></div>
-    <video src="https://www.dropbox.com/scl/fo/gdud4hkfamyzgzgmpx65y/ACQdNdT6092fn6lQv2K41cs/Argue%20in%20Style%20FINAL%20.mov?rlkey=j9dx0eicmlcumhujnd9akha0i&raw=1" autoplay muted loop playsinline preload="metadata"></video>
+    <video src="assets/hero-reel.mp4" poster="assets/hero-poster.jpg" autoplay muted loop playsinline preload="auto"></video>
   </div>
   <div class="hero__grade" aria-hidden="true"></div>
   <div class="hero__vignette" aria-hidden="true"></div>
@@ -532,12 +532,13 @@
   <section class="featured" id="work">
     <div class="featured__head">
       <h2>Selected Work<br/>2026</h2>
+      <a class="view-all" href="work.html">View all 32 films →</a>
     </div>
 
     <ol class="cinema" id="cinema">
       <li class="cinema__card" data-num="01">
         <div class="cinema__media">
-          <video src="https://dl.dropboxusercontent.com/scl/fi/zvgcbdr86ybhyjlavm2bv/Ellie-Gilbert-GOAL-Power-Play-9x16.MOV?rlkey=dfkx0k22ij5temr3jsthnjbeo&raw=1" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
+          <video src="https://dl.dropboxusercontent.com/scl/fi/zvgcbdr86ybhyjlavm2bv/Ellie-Gilbert-GOAL-Power-Play-9x16.MOV?rlkey=dfkx0k22ij5temr3jsthnjbeo&raw=1" poster="assets/work/power-play.webp" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
         </div>
         <div class="cinema__grade"></div>
         <div class="cinema__bar t"></div>
@@ -546,7 +547,7 @@
 
       <li class="cinema__card" data-num="02">
         <div class="cinema__media">
-          <video src="https://dl.dropboxusercontent.com/scl/fi/27b2fhc0rrkecu4rjdtxj/VB-VS.-NO.mp4?rlkey=6yzuglqs8jfp30zd90x8367lq&raw=1" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
+          <video src="https://dl.dropboxusercontent.com/scl/fi/27b2fhc0rrkecu4rjdtxj/VB-VS.-NO.mp4?rlkey=6yzuglqs8jfp30zd90x8367lq&raw=1" poster="assets/work/match-point.webp" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
         </div>
         <div class="cinema__grade"></div>
         <div class="cinema__bar t"></div>
@@ -555,7 +556,7 @@
 
       <li class="cinema__card" data-num="03">
         <div class="cinema__media">
-          <video src="https://dl.dropboxusercontent.com/scl/fi/e1ozn5grb5b2w6wz14v1n/WBB-VS-LEHIGH.mov?rlkey=j16aetqwzvfyh9nopra3dri7h&raw=1" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
+          <video src="https://dl.dropboxusercontent.com/scl/fi/e1ozn5grb5b2w6wz14v1n/WBB-VS-LEHIGH.mov?rlkey=j16aetqwzvfyh9nopra3dri7h&raw=1" poster="assets/work/hardwood.webp" muted loop playsinline preload="none" style="width:100%;height:100%;object-fit:cover;display:block"></video>
         </div>
         <div class="cinema__grade"></div>
         <div class="cinema__bar t"></div>
